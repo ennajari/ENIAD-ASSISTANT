@@ -34,7 +34,7 @@ motor==3.7.0
 qdrant-client==1.14.2
 
 # Security
-cryptography==49.0.0
+cryptography==51.0.1
 
 # Utilities
 requests==2.32.3
