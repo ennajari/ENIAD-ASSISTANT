@@ -24,7 +24,7 @@ langchain-community>=0.4.2
 
 # PDF Processing
 PyPDF2>=3.0.1
-pdfplumber>=0.11.4
+pdfplumber>=0.11.11
 
 # Image Processing & OCR
 Pillow>=11.1.0
