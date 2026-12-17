@@ -9,7 +9,7 @@ uvicorn[standard]>=0.34.0
 python-multipart>=0.0.20
 
 # Web Scraping
-beautifulsoup4>=4.12.3
+beautifulsoup4>=4.15.0
 requests>=2.32.3
 aiohttp>=3.11.12
 selenium>=4.27.1
