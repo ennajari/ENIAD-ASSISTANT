@@ -20,7 +20,7 @@
     "@tailwindcss/postcss": "^4.1.10",
     "axios": "^1.6.8",
     "file-saver": "^2.0.5",
-    "firebase": "^10.12.2",
+    "firebase": "^13.5.0",
     "gh-pages": "^6.1.1",
     "react": "^18.3.1",
     "react-dom": "^19.3.1",
