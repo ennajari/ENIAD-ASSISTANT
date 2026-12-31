@@ -25,7 +25,7 @@
     "react": "^18.3.1",
     "react-dom": "^19.3.1",
     "react-markdown": "^9.0.1",
-    "react-router-dom": "^7.18.7",
+    "react-router-dom": "^7.18.8",
     "remark-gfm": "^4.0.0",
     "uuid": "^11.1.1"
   },
