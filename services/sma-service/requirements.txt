@@ -48,7 +48,7 @@ pandas>=3.0.6
 
 # Additional dependencies for comprehensive search
 urllib3>=2.3.0
-chardet>=5.2.0
+chardet>=7.8.0
 certifi>=2026.11.20
 idna>=3.10
 lxml>=5.3.1
